@@ -2,7 +2,7 @@
 
 A set of Claude Code agents, skills and R scripts that help lab staff design, change, style and review REDCap data dictionaries, with an independent review before anything is uploaded.
 
-**Version:** see the `VERSION` file (scripts print it; CHANGELOG.md lists changes)  ·  **REDCap reference pages:** v17.6.7  ·  ✏️ **Maintainer:** <name, email>
+**Version:** see the `VERSION` file (scripts print it; CHANGELOG.md lists changes)  ·  **REDCap reference pages:** v17.6.7  ·   **Maintainer:** David.Pagliaccio@nyspi.columbia.edu
 
 ## What it does
 

@@ -1,7 +1,5 @@
 # REDCap dictionary toolkit for Claude Code
 
-> **DRAFT README — edit before sharing.** Sections marked ✏️ need lab-specific details.
-
 A set of Claude Code agents, skills and R scripts that help lab staff design, change, style and review REDCap data dictionaries, with an independent review before anything is uploaded.
 
 **Version:** see the `VERSION` file (scripts print it; CHANGELOG.md lists changes)  ·  **REDCap reference pages:** v17.6.7  ·  ✏️ **Maintainer:** <name, email>
@@ -26,7 +24,7 @@ A set of Claude Code agents, skills and R scripts that help lab staff design, ch
 
 ## Requirements
 
-- Claude Code (✏️ version tested: …)
+- Claude Code 
 - macOS or Linux with bash. Windows: Git Bash, install with `--copy` (untested).
 - R ≥ 4.1 (≥ 4.2 on Windows) with the `jsonlite` package for script checks and tests. Without R the agents still work, but script checks and the tester are skipped and every report says so.
 - Optional: `jq` (the hooks have a built-in fallback).
@@ -34,7 +32,7 @@ A set of Claude Code agents, skills and R scripts that help lab staff design, ch
 ## Install
 
 ```bash
-git clone ✏️<repo-url> ~/tools/redcap-toolkit      # a permanent place, not Downloads
+git clone (https://github.com/dpagliaccio/claude_redcap-toolkit ~/tools/redcap-toolkit      # a permanent place, not Downloads
 cd ~/tools/redcap-toolkit
 bash install.sh         # links into ~/.claude; use --copy on Windows or if links fail
 Rscript ~/.claude/redcap-toolkit/tests/run_tests.R  # should end with TESTS: passed=N failed=0
@@ -96,7 +94,7 @@ skills/redcap-guide/       shared knowledge, preloaded into every agent
                            read_project_xml (summary and drift), status (close-out check),
                            find_refs (where a field or phrase is used),
                            check_alerts (lab rule for alerts that email participants)
-  lab/lab_conventions.md   ✏️ lab-wide conventions (example values; edit)
+  lab/lab_conventions.md   ✏️ needs revision: lab-wide conventions (example values; edit)
 skills/redcap-setup/       /redcap-setup + workspace templates
 skills/redcap-build/       /redcap-build
 skills/redcap-style/       /redcap-style
@@ -111,7 +109,7 @@ install.sh
 
 Each REDCap project gets its own workspace folder (layout in `skills/redcap-guide/references/project_files.md`). Workspaces hold metadata and drafts only and can be their own git repositories.
 
-## Lab conventions ✏️
+## Lab conventions ✏️ needs revision:
 
 Edit `skills/redcap-guide/lab/lab_conventions.md` with the lab's agreed naming, coding and missing-data rules before sharing. Projects can override any of them in their own `project_conventions.md`.
 
@@ -133,10 +131,6 @@ The action tag, smart variable and function lists come from our server's own hel
 - Windows is untested.
 - R's text locale: if R runs without a UTF-8 locale (`Sys.getlocale()` returns "C", common when Claude Code starts R), versions before 0.1.4 wrote accented letters and non-breaking spaces as `<U+00E9>`-style codes. 0.1.4 writes files byte for byte, switches R to a UTF-8 locale when one exists, and flags any `<U+...>` codes as critical (ENCODING-ESCAPE, DIFF-ENCODING). Optional: add `export LANG=en_US.UTF-8` to `~/.zshrc`.
 
-## Contributing ✏️
 
-Changes to agents, skills or scripts: open a branch, run both test suites, run the reviewer agent tests (ask Claude Code: "use redcap-tester to run the agent tests"), and add a line to `CHANGELOG.md`.
-
-## License ✏️
-
-<choose a license or "internal use only">
+## License 
+MIT

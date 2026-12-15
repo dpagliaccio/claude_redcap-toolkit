@@ -53,3 +53,27 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# --- redcap-toolkit additions ---
+# Never commit participant data or real project exports
+*_DATA_*
+*.REDCap.xml
+*.zip
+project_settings.json
+drafts/
+history/
+.claude/agent-memory/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exceptions: synthetic test fixtures and the settings template
+!tests/fixtures/
+!tests/fixtures/**
+!skills/redcap-setup/templates/project_settings_template.json

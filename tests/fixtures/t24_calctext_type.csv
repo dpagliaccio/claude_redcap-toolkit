@@ -1,0 +1,19 @@
+Variable / Field Name,Form Name,Section Header,Field Type,Field Label,"Choices, Calculations, OR Slider Labels",Field Note,Text Validation Type OR Show Slider Number,Text Validation Min,Text Validation Max,Identifier?,Branching Logic (Show field only if...),Required Field?,Custom Alignment,Question Number (surveys only),Matrix Group Name,Matrix Ranking?,Field Annotation
+record_id,enrollment,,text,Record ID,,,,,,,,,,,,,
+enroll_date,enrollment,,text,Enrollment date,,,date_ymd,,,,,,,,,,@TODAY
+consent_given,enrollment,,yesno,Participant gave consent,,,,,,,,,,,,,
+contact_email,enrollment,,text,Email address for study reminders,,,email,,,y,[consent_given]='1',,,,,,
+ref_source,enrollment,,checkbox,How did you hear about the study?,"1, Clinic | 2, Flyer | 3, Friend | 4, Other",,,,,,,,,,,,
+ref_source_other,enrollment,,text,Other source,,,,,,,[ref_source(4)]='1',,,,,,
+dem_age,demographics,,text,Age (years),,,integer,18,99,,,,,,,,
+dem_sex,demographics,,radio,Sex assigned at birth,"1, Female | 2, Male | 3, Intersex | 99, Prefer not to answer",,,,,,,,,,,,"@CALCTEXT(if([dem_age]>50,'1','2'))"
+dem_handedness,demographics,,dropdown,Handedness,"1, Right | 2, Left | 3, Both",,,,,,,,,,,,
+dem_notes,demographics,,notes,Staff notes,,Do not enter names or other identifying details.,,,,,,,,,,,
+mood_01,mood,"In the past two weeks, how often did you... (example items)",radio,Example item 1,"0, Never | 1, Sometimes | 2, Often | 3, Always",,,,,,,,,,mood_items,,
+mood_02,mood,,radio,Example item 2,"0, Never | 1, Sometimes | 2, Often | 3, Always",,,,,,,,,,mood_items,,
+mood_03,mood,,radio,Example item 3,"0, Never | 1, Sometimes | 2, Often | 3, Always",,,,,,,,,,mood_items,,
+mood_rating,mood,,slider,Overall mood today,Very low | Middle | Very high,,number,0,100,,,,,,,,
+mood_total,mood,,calc,Example total score,"sum([mood_01],[mood_02],[mood_03])",,,,,,,,,,,,@HIDDEN-SURVEY
+mood_missing,mood,,calc,Number of items left blank,"sum(if(isblankormissingcode([mood_01]),1,0),if(isblankormissingcode([mood_02]),1,0),if(isblankormissingcode([mood_03]),1,0))",,,,,,,,,,,,@HIDDEN-SURVEY
+mood_band,mood,,text,Score band,,,,,,,,,,,,,"@CALCTEXT(if([mood_total]>=6,'higher','lower')) @HIDDEN-SURVEY"
+mood_reminder,mood,,descriptive,"You left [mood_missing] question(s) blank. You can go back and answer them, or continue.",,,,,,,[mood_missing] > 0,,,,,,

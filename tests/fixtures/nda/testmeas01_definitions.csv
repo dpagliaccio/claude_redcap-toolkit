@@ -1,0 +1,9 @@
+ElementName,DataType,Size,Required,ElementDescription,ValueRange,Notes,Aliases
+subjectkey,GUID,,Required,Subject GUID,,,
+src_subject_id,String,20,Required,Lab subject ID,,,
+interview_date,Date,,Required,Date of interview,,,
+interview_age,Integer,,Required,Age in months,0::1260,,
+sex,String,20,Required,Sex,M;F;O;NR,,
+tm_01,Integer,,Recommended,Example item 1,0::3,,
+tm_02,Integer,,Recommended,Example item 2,0::3,,tmitem2
+tm_03,Integer,,Recommended,Example item 3,0::3,,

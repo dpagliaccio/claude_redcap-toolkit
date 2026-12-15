@@ -1,0 +1,4 @@
+{
+  "description": "Test: must be refused because save_and_return is not a design column",
+  "all_surveys": {"save_and_return": "1"}
+}

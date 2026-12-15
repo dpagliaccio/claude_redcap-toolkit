@@ -1,0 +1,453 @@
+{
+ "redcap_version": "17.6.7",
+ "saved": "2026-12-11",
+ "note": "Names extracted from the server's own help pages. Module tags work only where that module is enabled. Smart variable list may include names that appear only in examples; check smart_variables_v17.6.7.md when unsure.",
+ "action_tags_builtin": [
+  "@APPUSERNAME-APP",
+  "@BARCODE-APP",
+  "@CALCDATE",
+  "@CALCTEXT",
+  "@CHARLIMIT",
+  "@CONSENT-VERSION",
+  "@DEFAULT",
+  "@DOWNLOAD-COUNT",
+  "@FORCE-MINMAX",
+  "@HIDDEN",
+  "@HIDDEN-APP",
+  "@HIDDEN-FORM",
+  "@HIDDEN-PDF",
+  "@HIDDEN-SURVEY",
+  "@HIDEBUTTON",
+  "@HIDECHOICE",
+  "@HIDEDATEPICKER",
+  "@IF",
+  "@INLINE",
+  "@INLINE-PREVIEW",
+  "@LANGUAGE-CURRENT-FORM",
+  "@LANGUAGE-CURRENT-SURVEY",
+  "@LANGUAGE-FORCE",
+  "@LANGUAGE-FORCE-FORM",
+  "@LANGUAGE-FORCE-SURVEY",
+  "@LANGUAGE-MENU-STATIC",
+  "@LANGUAGE-SET",
+  "@LANGUAGE-SET-FORM",
+  "@LANGUAGE-SET-SURVEY",
+  "@LATITUDE",
+  "@LONGITUDE",
+  "@MAXCHECKED",
+  "@MAXCHOICE",
+  "@MAXCHOICE-SURVEY-COMPLETE",
+  "@MC-FIELD-FILE-IMAGECAPTURE",
+  "@MC-FIELD-FILE-VIDEOCAPTURE",
+  "@MC-FIELD-HIDDEN",
+  "@MC-FIELD-TEXT-BARCODE",
+  "@MC-PARTICIPANT-CODE",
+  "@MC-PARTICIPANT-JOINDATE",
+  "@MC-PARTICIPANT-JOINDATE-UTC",
+  "@MC-PARTICIPANT-TIMEZONE",
+  "@MC-TASK-ENDDATE",
+  "@MC-TASK-SCHEDULEDATE",
+  "@MC-TASK-SERIALIZEDRESULT",
+  "@MC-TASK-STARTDATE",
+  "@MC-TASK-STATUS",
+  "@MC-TASK-SUPPLEMENTALDATA",
+  "@MC-TASK-UUID",
+  "@NOMISSING",
+  "@NONEOFTHEABOVE",
+  "@NOW",
+  "@NOW-SERVER",
+  "@NOW-UTC",
+  "@PASSWORDMASK",
+  "@PLACEHOLDER",
+  "@RANDOMORDER",
+  "@READONLY",
+  "@READONLY-APP",
+  "@READONLY-FORM",
+  "@READONLY-SURVEY",
+  "@RICHTEXT",
+  "@SAVE-PROMPT-EXEMPT",
+  "@SAVE-PROMPT-EXEMPT-WHEN-AUTOSET",
+  "@SETVALUE",
+  "@SHOWCHOICE",
+  "@SYNC-APP",
+  "@TODAY",
+  "@TODAY-SERVER",
+  "@TODAY-UTC",
+  "@USERNAME",
+  "@WORDLIMIT"
+ ],
+ "action_tags_external_modules": [
+  {
+   "tag": "@ADDDAYSBUTTON",
+   "module": "Time Enhancements (v1.0.2)"
+  },
+  {
+   "tag": "@ALLOWFUTURE",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@AUTOSAVE",
+   "module": "Auto-Save Value (v2.1.0)"
+  },
+  {
+   "tag": "@AUTOSAVE-FORM",
+   "module": "Auto-Save Value (v2.1.0)"
+  },
+  {
+   "tag": "@AUTOSAVE-FORM-HIDEICON",
+   "module": "Auto-Save Value (v2.1.0)"
+  },
+  {
+   "tag": "@AUTOSAVE-SURVEY",
+   "module": "Auto-Save Value (v2.1.0)"
+  },
+  {
+   "tag": "@AUTOSAVE-SURVEY-SHOWICON",
+   "module": "Auto-Save Value (v2.1.0)"
+  },
+  {
+   "tag": "@BARCODES",
+   "module": "Barcodes (v1.0.1)"
+  },
+  {
+   "tag": "@DEFAULT-CALC",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@DEFAULT-FROM-PREVIOUS-EVENT",
+   "module": "Auto Populate Fields (v2.7.0)"
+  },
+  {
+   "tag": "@DEFAULT-FROM-PREVIOUS-EVENT_",
+   "module": "Auto Populate Fields (v2.7.0)"
+  },
+  {
+   "tag": "@DEFAULT_",
+   "module": "Auto Populate Fields (v2.7.0)"
+  },
+  {
+   "tag": "@FUTURE",
+   "module": "Date Validation Action Tags (v1.1.2)"
+  },
+  {
+   "tag": "@HIDEREPEAT",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDEREPEAT-FORM",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDEREPEAT-SURVEY",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMIT",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMIT-FORM",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMIT-SURVEY",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMITONLY",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMITONLY-FORM",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@HIDESUBMITONLY-SURVEY",
+   "module": "HIDESUBMIT Action Tags (v3.1.0)"
+  },
+  {
+   "tag": "@IMAGEMAP",
+   "module": "Image Map (v1.15.0)"
+  },
+  {
+   "tag": "@INSTANCETABLE",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-ADDBTNLABEL",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-FILTER",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDE",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDEADD",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDECHOICEVALUES",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDEFORMINMENU",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDEFORMSTATUS",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-HIDEINSTANCECOL",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-LABEL",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-PAGESIZE",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-PREFILL",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-REF",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-SCROLLX",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-SORTCOL",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@INSTANCETABLE-VARLIST",
+   "module": "Instance Table (v1.13.5)"
+  },
+  {
+   "tag": "@IP-ENCRYPT",
+   "module": "IP Encrypt (v1.6.0)"
+  },
+  {
+   "tag": "@LOWERCASE",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@MGB_RANDOMNUMBER",
+   "module": "MGB Random Number ActionTag (v1.1.0)"
+  },
+  {
+   "tag": "@NEXTWORKDAYBUTTON",
+   "module": "Time Enhancements (v1.0.2)"
+  },
+  {
+   "tag": "@NOTFUTURE",
+   "module": "Date Validation Action Tags (v1.1.2)"
+  },
+  {
+   "tag": "@NOTPAST",
+   "module": "Date Validation Action Tags (v1.1.2)"
+  },
+  {
+   "tag": "@OPTGROUP",
+   "module": "OptGroup (v1.0.0)"
+  },
+  {
+   "tag": "@PAST",
+   "module": "Date Validation Action Tags (v1.1.2)"
+  },
+  {
+   "tag": "@PDFI",
+   "module": "PDF Injector (v3.1.1)"
+  },
+  {
+   "tag": "@QRCODE",
+   "module": "QR Code (v1.2.3)"
+  },
+  {
+   "tag": "@RANDOMNUMBER",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@RANK",
+   "module": "Rank Field (v1.0.1)"
+  },
+  {
+   "tag": "@REGEX",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@REPORT-LABEL",
+   "module": "Extended Reports (v2.4.7)"
+  },
+  {
+   "tag": "@STOPWATCH",
+   "module": "Stopwatch (v1.2.0)"
+  },
+  {
+   "tag": "@STOPWATCH-CAPTURE",
+   "module": "Stopwatch (v1.2.0)"
+  },
+  {
+   "tag": "@STOPWATCH-LAP",
+   "module": "Stopwatch (v1.2.0)"
+  },
+  {
+   "tag": "@SURVEY-AUTH",
+   "module": "Survey Auth (v2.4.0)"
+  },
+  {
+   "tag": "@TOMORROWBUTTON",
+   "module": "Time Enhancements (v1.0.2)"
+  },
+  {
+   "tag": "@UPPERCASE",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@VALIDATE-LOGIC",
+   "module": "Validation Tweaker (v2.2.3)"
+  },
+  {
+   "tag": "@VALIDATE-MESSAGE",
+   "module": "Validation Tweaker (v2.2.3)"
+  }
+ ],
+ "smart_variables": [
+  "[aggregate-count]",
+  "[aggregate-max]",
+  "[aggregate-mean]",
+  "[aggregate-median]",
+  "[aggregate-min]",
+  "[aggregate-stdev]",
+  "[aggregate-sum]",
+  "[aggregate-unique]",
+  "[arm-label]",
+  "[arm-number]",
+  "[bar-chart]",
+  "[calendar-link]",
+  "[calendar-url]",
+  "[current-instance]",
+  "[data-table]",
+  "[donut-chart]",
+  "[email-unsubscribe-url]",
+  "[email-unsubscribed]",
+  "[email-verified]",
+  "[email-verify-url]",
+  "[event-id]",
+  "[event-label]",
+  "[event-name]",
+  "[event-number]",
+  "[first-event-label]",
+  "[first-event-name]",
+  "[first-instance]",
+  "[form-link]",
+  "[form-url]",
+  "[instrument-label]",
+  "[instrument-name]",
+  "[is-form]",
+  "[is-survey]",
+  "[last-event-label]",
+  "[last-event-name]",
+  "[last-instance]",
+  "[mycap-participant-code]",
+  "[mycap-participant-url]",
+  "[mycap-project-code]",
+  "[new-instance]",
+  "[next-event-label]",
+  "[next-event-name]",
+  "[next-instance]",
+  "[pie-chart]",
+  "[previous-event-label]",
+  "[previous-event-name]",
+  "[previous-instance]",
+  "[project-id]",
+  "[project-irb-number]",
+  "[project-purpose]",
+  "[project-status]",
+  "[project-title]",
+  "[rand-number]",
+  "[rand-time]",
+  "[rand-utc-time]",
+  "[record-dag-id]",
+  "[record-dag-label]",
+  "[record-dag-name]",
+  "[record-name]",
+  "[redcap-base-url]",
+  "[redcap-version-url]",
+  "[redcap-version]",
+  "[scatter-plot]",
+  "[stats-table]",
+  "[survey-access-code]",
+  "[survey-base-url]",
+  "[survey-link]",
+  "[survey-queue-link]",
+  "[survey-queue-url]",
+  "[survey-time-completed]",
+  "[survey-title]",
+  "[survey-url]",
+  "[user-dag-id]",
+  "[user-dag-label]",
+  "[user-dag-name]",
+  "[user-email]",
+  "[user-fullname]",
+  "[user-name]",
+  "[user-role-id]",
+  "[user-role-label]",
+  "[user-role-name]"
+ ],
+ "special_functions": [
+  "abs",
+  "age_at_date",
+  "concat",
+  "concat_ws",
+  "contains",
+  "datediff",
+  "day",
+  "dayoftheweek",
+  "ends_with",
+  "exponential",
+  "find",
+  "hasmissingcode",
+  "if",
+  "isblanknotmissingcode",
+  "isblankormissingcode",
+  "isinteger",
+  "ismissingcode",
+  "isnumber",
+  "left",
+  "length",
+  "log",
+  "lower",
+  "max",
+  "mean",
+  "median",
+  "mid",
+  "min",
+  "mod",
+  "month",
+  "not_contain",
+  "random",
+  "replace_text",
+  "right",
+  "round",
+  "rounddown",
+  "roundup",
+  "sqrt",
+  "starts_with",
+  "stdev",
+  "sum",
+  "trim",
+  "upper",
+  "year"
+ ]
+}

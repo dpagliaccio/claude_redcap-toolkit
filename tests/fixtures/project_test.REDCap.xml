@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:redcap="https://projectredcap.org" xsi:schemaLocation="http://www.cdisc.org/ns/odm/v1.3 schema/odm/ODM1-3-1.xsd" ODMVersion="1.3.1" FileOID="000-00-0000" FileType="Snapshot" Description="Toolkit test project (synthetic)" AsOfDateTime="2026-12-13T12:00:00" CreationDateTime="2026-12-13T12:00:00" SourceSystem="REDCap" SourceSystemVersion="17.6.10">
+<Study OID="Project.ToolkitTest">
+<GlobalVariables>
+	<StudyName>Toolkit test project</StudyName>
+	<StudyDescription>Synthetic metadata for the toolkit tests. No records.</StudyDescription>
+	<ProtocolName>Toolkit test project</ProtocolName>
+	<redcap:RecordAutonumberingEnabled>1</redcap:RecordAutonumberingEnabled>
+	<redcap:CustomRecordLabel></redcap:CustomRecordLabel>
+	<redcap:SecondaryUniqueField></redcap:SecondaryUniqueField>
+	<redcap:SchedulingEnabled>0</redcap:SchedulingEnabled>
+	<redcap:SurveysEnabled>1</redcap:SurveysEnabled>
+	<redcap:SurveyInvitationEmailField>contact_email</redcap:SurveyInvitationEmailField>
+	<redcap:PreventBranchingEraseValues>0</redcap:PreventBranchingEraseValues>
+	<redcap:RequireChangeReason>0</redcap:RequireChangeReason>
+	<redcap:DataResolutionWorkflowEnabled>0</redcap:DataResolutionWorkflowEnabled>
+	<redcap:HideFilledForms>1</redcap:HideFilledForms>
+	<redcap:HideDisabledForms>0</redcap:HideDisabledForms>
+	<redcap:MyCapEnabled>0</redcap:MyCapEnabled>
+	<redcap:ProtectedEmailMode>0</redcap:ProtectedEmailMode>
+	<redcap:ProtectedEmailModeTrigger>ALL</redcap:ProtectedEmailModeTrigger>
+	<redcap:MissingDataCodes>NA, Not applicable
+UNK, Unknown</redcap:MissingDataCodes>
+	<redcap:RepeatingInstrumentsAndEvents>
+		<redcap:RepeatingInstruments>
+			<redcap:RepeatingInstrument redcap:UniqueEventName="followup_arm_1" redcap:RepeatInstrument="mood" redcap:CustomLabel="[mood_total]"/>
+		</redcap:RepeatingInstruments>
+	</redcap:RepeatingInstrumentsAndEvents>
+	<redcap:AlertsGroup>
+		<redcap:Alerts alert_title="Left-handed &amp; consented" alert_type="EMAIL" email_deleted="0" form_name="demographics" alert_condition="[dem_handedness] = &#039;2&#039; and [consent_given] = &#039;1&#039;" email_to="[contact_email]" email_subject="Thank you" alert_message="&lt;p&gt;Your age on file is [dem_age].&lt;/p&gt;" email_sent="1" alert_number="1"/>
+	</redcap:AlertsGroup>
+	<redcap:SurveysGroup>
+		<redcap:Surveys form_name="mood" title="Mood" instructions="&lt;p&gt;Please answer every question.&lt;/p&gt;" survey_enabled="1" save_and_return="1" save_and_return_code_bypass="0" edit_completed_response="0" end_survey_redirect_next_survey_logic="[mood_total] &gt; 3" email_participant_field="" theme="" text_size="0"/>
+	</redcap:SurveysGroup>
+	<redcap:EconsentGroup>
+		<redcap:Econsent survey_id="mood" version="1" active="1" allow_edit="0" firstname_field="" lastname_field="" dob_field="" consent_form_location_field="" ID="1"/>
+	</redcap:EconsentGroup>
+	<redcap:FormDisplayLogicConditionsGroup>
+		<redcap:FormDisplayLogicConditions control_condition="[consent_given] = &#039;1&#039;" forms_events="baseline_arm_1:mood,followup_arm_1:mood" apply_to_data_entry="1" apply_to_survey="1" apply_to_mycap="0"/>
+		<redcap:FormDisplayLogicConditions control_condition="[enroll_date] &lt;&gt; &quot;&quot;" forms_events=":demographics" apply_to_data_entry="1" apply_to_survey="0" apply_to_mycap="0"/>
+	</redcap:FormDisplayLogicConditionsGroup>
+	<redcap:ReportsGroup>
+		<redcap:Reports title="Handedness check" unique_report_name="R-TEST1" advanced_logic="[dem_handedness] &lt;&gt; &quot;&quot;" limiter_logic="" redcap_reports_fields="record_id,dem_age,dem_handedness" ID="1"/>
+	</redcap:ReportsGroup>
+	<redcap:RecordDashboardsGroup>
+		<redcap:RecordDashboards title="Consented" filter_logic="[consent_given]=&#039;1&#039;" sort_field_name="" selected_forms_events=":enrollment,:mood"/>
+	</redcap:RecordDashboardsGroup>
+	<redcap:UserRolesGroup>
+		<redcap:UserRoles role_name="Coordinator" unique_role_name="U-TEST1" design="0" data_export_tool="0"/>
+	</redcap:UserRolesGroup>
+</GlobalVariables>
+<MetaDataVersion OID="Metadata.ToolkitTest_2026-12-13_1200" Name="Toolkit test project" redcap:RecordIdField="record_id">
+	<Protocol>
+		<StudyEventRef StudyEventOID="Event.baseline_arm_1" OrderNumber="1" Mandatory="No"/>
+		<StudyEventRef StudyEventOID="Event.followup_arm_1" OrderNumber="2" Mandatory="No"/>
+	</Protocol>
+	<StudyEventDef OID="Event.baseline_arm_1" Name="Baseline" Type="Common" Repeating="No" redcap:EventName="Baseline" redcap:CustomEventLabel="" redcap:UniqueEventName="baseline_arm_1" redcap:ArmNum="1" redcap:ArmName="Arm 1" redcap:DayOffset="0" redcap:OffsetMin="0" redcap:OffsetMax="0">
+		<FormRef FormOID="Form.enrollment" OrderNumber="1" Mandatory="No" redcap:FormName="enrollment"/>
+		<FormRef FormOID="Form.mood" OrderNumber="2" Mandatory="No" redcap:FormName="mood"/>
+	</StudyEventDef>
+	<StudyEventDef OID="Event.followup_arm_1" Name="Follow-up" Type="Common" Repeating="No" redcap:EventName="Follow-up" redcap:CustomEventLabel="" redcap:UniqueEventName="followup_arm_1" redcap:ArmNum="1" redcap:ArmName="Arm 1" redcap:DayOffset="30" redcap:OffsetMin="0" redcap:OffsetMax="0">
+		<FormRef FormOID="Form.mood" OrderNumber="1" Mandatory="No" redcap:FormName="mood"/>
+	</StudyEventDef>
+	<FormDef OID="Form.enrollment" Name="Enrollment" Repeating="No" redcap:FormName="enrollment">
+	</FormDef>
+	<FormDef OID="Form.demographics" Name="Demographics" Repeating="No" redcap:FormName="demographics">
+	</FormDef>
+	<FormDef OID="Form.mood" Name="Mood" Repeating="No" redcap:FormName="mood">
+	</FormDef>
+</MetaDataVersion>
+</Study>
+</ODM>

@@ -1,0 +1,34 @@
+{
+  "spec_version": 1,
+  "mode": "full",
+  "description": "Test: small new project built from scratch",
+  "forms": [
+    {
+      "form_name": "enrollment",
+      "fields": [
+        {"field_name": "record_id", "field_type": "text", "field_label": "Record ID"},
+        {"field_name": "enroll_date", "field_type": "text", "field_label": "Enrollment date",
+         "validation": "date_ymd", "field_annotation": "@TODAY"},
+        {"field_name": "consent_given", "field_type": "yesno", "field_label": "Participant gave consent"},
+        {"field_name": "contact_email", "field_type": "text", "field_label": "Email address for study reminders",
+         "validation": "email", "identifier": true, "branching_logic": "[consent_given]='1'"}
+      ]
+    },
+    {
+      "form_name": "mood",
+      "fields": [
+        {"field_name": "mood_01", "field_type": "radio", "field_label": "Example item 1",
+         "section_header": "In the past two weeks, how often did you... (example items)",
+         "choices": [{"code": "0", "label": "Never"}, {"code": "1", "label": "Sometimes"},
+                     {"code": "2", "label": "Often"}, {"code": "3", "label": "Always"}],
+         "matrix_group_name": "mood_items"},
+        {"field_name": "mood_02", "field_type": "radio", "field_label": "Example item 2",
+         "choices": [{"code": "0", "label": "Never"}, {"code": "1", "label": "Sometimes"},
+                     {"code": "2", "label": "Often"}, {"code": "3", "label": "Always"}],
+         "matrix_group_name": "mood_items"},
+        {"field_name": "mood_total", "field_type": "calc", "field_label": "Example total score",
+         "calculation": "sum([mood_01],[mood_02])", "field_annotation": "@HIDDEN-SURVEY"}
+      ]
+    }
+  ]
+}

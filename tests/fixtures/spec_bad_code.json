@@ -1,0 +1,13 @@
+{
+  "spec_version": 1,
+  "mode": "full",
+  "description": "Test: must be refused because a choice code is a number, not a string",
+  "forms": [
+    {"form_name": "enrollment",
+     "fields": [
+       {"field_name": "record_id", "field_type": "text", "field_label": "Record ID"},
+       {"field_name": "consent_given", "field_type": "radio", "field_label": "Consent",
+        "choices": [{"code": 1, "label": "Yes"}, {"code": "0", "label": "No"}]}
+     ]}
+  ]
+}

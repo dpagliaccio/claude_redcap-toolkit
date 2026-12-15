@@ -1,0 +1,36 @@
+test_id,fixture,use_project,events,mapping,expect_check,expect_severity,description
+T01a,t01_name_length.csv,no,,,NAME-LENGTH-WARN,warning,Variable name longer than 26 characters
+T01b,t01_name_length.csv,no,,,NAME-LENGTH-MAX,critical,Variable name longer than 100 characters
+T02,t02_name_format.csv,no,,,NAME-FORMAT,critical,Uppercase letters in a variable name
+T03,t03_name_duplicate.csv,no,,,NAME-DUPLICATE,critical,Same variable name twice
+T04,t04_form_split.csv,no,,,FORM-SPLIT,critical,Rows of one form not together
+T05a,t05_choice_code.csv,no,,,CHOICES-CODE,critical,Choice code with a space
+T05b,t05_choice_code.csv,no,,,CHOICES-DUPLICATE,critical,Same choice code twice
+T06,t06_impossible_value.csv,no,,,LOGIC-IMPOSSIBLE-VALUE,warning,Branching compares with a code the field does not have
+T07,t07_unknown_field.csv,no,,,LOGIC-FIELD,critical,Branching refers to a field that does not exist
+T08,t08_circular_branching.csv,no,,,LOGIC-CIRCULAR,critical,Two fields each shown only if the other is answered
+T09,t09_circular_calc.csv,no,,,CALC-CIRCULAR,critical,Two calculations that depend on each other
+T10,t10_calc_chain.csv,no,,,CALC-CHAIN,suggestion,Chain of three calculated fields
+T11,t11_unknown_tag.csv,no,,,TAG-UNKNOWN,critical,Misspelled action tag
+T12a,t12_module_tag.csv,yes,,,TAG-MODULE,critical,Module action tag when the module is not enabled
+T12b,t12_module_tag.csv,no,,,TAG-MODULE,warning,Module action tag when enabled modules are not recorded
+T13,t13_identifier.csv,no,,,IDENT-POSSIBLE,warning,Phone number field not flagged as an identifier
+T14,t14_date_no_validation.csv,no,,,DATE-NO-VALIDATION,warning,Date field without date validation
+T15,t15_matrix_mismatch.csv,no,,,MATRIX-CHOICES,critical,Matrix items with different choices
+T16a,t16_validation.csv,no,,,VALID-WRONG-FIELD,critical,Validation type on a radio field
+T16b,t16_validation.csv,no,,,VALID-MINMAX-ORDER,critical,Minimum greater than maximum
+T17,t17_checkbox_code.csv,no,,,LOGIC-CHECKBOX-CODE,critical,Checkbox code in logic that the field does not have
+T18a,t18_events.csv,no,events_test.csv,mapping_test.csv,LOGIC-EVENT,critical,Logic refers to an event that does not exist
+T18b,t18_events.csv,no,events_test.csv,mapping_test.csv,STRUCT-FORM-UNMAPPED,warning,Form not assigned to any event
+T19,t19_tag_conflict.csv,no,,,TAG-CONFLICT,critical,@CHARLIMIT and @WORDLIMIT on one field
+T20,t20_reserved_name.csv,no,,,NAME-RESERVED,critical,Field named <form>_complete
+T21,t21_brackets.csv,no,,,LOGIC-BRACKETS,critical,Unbalanced parentheses in branching logic
+T22,t22_function.csv,no,,,LOGIC-FUNCTION,warning,Unknown function in a calculation
+T23,t23_lowercase_tag.csv,no,,,TAG-LOWERCASE,warning,Action tag written in lowercase
+T24,t24_calctext_type.csv,no,,,TAG-CONFLICT,critical,@CALCTEXT on a radio field
+T25,t25_note_in_annotation.csv,no,,,TAG-UNKNOWN,warning,Uppercase note in an annotation is only a warning
+T26,t26_module_tag_suffix.csv,yes,,,TAG-MODULE,critical,Numbered module tag (@DEFAULT_1) is recognised as a module tag
+T27,t27_required_calc.csv,no,,,REQUIRED-NOT-INPUT,warning,Required flag on a calculated field
+T28,t28_required_hidden.csv,no,,,REQUIRED-HIDDEN,warning,Required field hidden from participants with @HIDDEN-SURVEY
+T29,t29_calc_branching_hidden.csv,no,,,CALC-BRANCHING,critical,Hidden calculated field with branching logic
+T30,t30_calc_branching.csv,no,,,CALC-BRANCHING,critical,no outer if()

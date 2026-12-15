@@ -1,0 +1,5 @@
+redcap_field,nda_structure,nda_element,status,transform,reason,decided_by,decided_on
+mood_01,testmeas01,tm_01,mapped,,,test,2026-12-11
+mood_02,testmeas01,tm_2,mapped,,,test,2026-12-11
+mood_03,testmeas01,tm_03,override,,,test,2026-12-11
+dem_sex,testmeas01,sex,mapped,,,test,2026-12-11

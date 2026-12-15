@@ -1,0 +1,19 @@
+{
+  "toolkit_version": "",
+  "redcap_version": "17.6.7",
+  "project_status": "development",
+  "protected_forms": [],
+  "data_safe_forms": [],
+  "modules_enabled": [],
+  "missing_data_codes": [],
+  "extra_validation_types": [],
+  "max_variable_length": 26,
+  "nda_matching": "undecided",
+  "nimh_funded": "undecided",
+  "longitudinal": "undecided",
+  "econsent_forms": [],
+  "identifier_check": "on",
+  "staff_email_domains": [],
+  "staff_email_fields": [],
+  "accepted_findings": []
+}

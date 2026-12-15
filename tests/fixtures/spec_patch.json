@@ -1,0 +1,24 @@
+{
+  "spec_version": 1,
+  "mode": "patch",
+  "description": "Test: changes to an existing project",
+  "operations": [
+    {"op": "add_form", "form_name": "sleep", "after_form": "END",
+     "fields": [
+       {"field_name": "sleep_hours", "field_type": "text", "field_label": "Hours of sleep last night",
+        "validation": "number", "validation_min": "0", "validation_max": "24"},
+       {"field_name": "sleep_quality", "field_type": "radio", "field_label": "How well did you sleep?",
+        "choices": [{"code": "1", "label": "Poorly"}, {"code": "2", "label": "Fairly well"},
+                    {"code": "3", "label": "Very well"}]}
+     ]},
+    {"op": "add_fields", "form_name": "demographics", "after_field": "dem_age",
+     "fields": [
+       {"field_name": "dem_education", "field_type": "dropdown", "field_label": "Highest education completed",
+        "choices": [{"code": "1", "label": "High school or less"}, {"code": "2", "label": "Some college"},
+                    {"code": "3", "label": "College degree or higher"}]}
+     ]},
+    {"op": "update_field", "field_name": "dem_handedness", "set": {"field_label": "Dominant hand"}},
+    {"op": "delete_field", "field_name": "dem_notes"},
+    {"op": "move_field", "field_name": "mood_rating", "after_field": "mood_band"}
+  ]
+}

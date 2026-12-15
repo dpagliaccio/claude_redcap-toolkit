@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/drafts/**)",
+      "Edit(/.claude/agent-memory/**)",
+      "Bash(Rscript *redcap-toolkit/skills/redcap-guide/scripts/*)",
+      "Bash(Rscript *redcap-toolkit/tests/run_tests.R*)",
+      "Bash(ls *)",
+      "Bash(pwd)"
+    ],
+    "deny": [
+      "Read(*_DATA_*)",
+      "Edit(*_DATA_*)",
+      "Edit(/baseline/**)",
+      "Edit(/harmonization/nda/**)"
+    ]
+  }
+}

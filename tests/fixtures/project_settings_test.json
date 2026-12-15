@@ -1,0 +1,13 @@
+{
+  "toolkit_version": "0.1.0",
+  "redcap_version": "17.6.7",
+  "project_status": "production",
+  "protected_forms": [
+    "enrollment"
+  ],
+  "modules_enabled": [],
+  "missing_data_codes": [],
+  "extra_validation_types": [],
+  "max_variable_length": 26,
+  "nda_matching": "yes"
+}

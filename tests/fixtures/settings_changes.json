@@ -1,0 +1,5 @@
+{
+  "description": "Test: styling-only changes",
+  "all_surveys": {"theme_bg_page": "F4F4F4"},
+  "surveys": {"mood": {"title": "Daily check-in"}}
+}

@@ -1,0 +1,2 @@
+form_name,title,survey_enabled,save_and_return,text_size,font_family,theme_bg_page,custom_css
+mood,Daily check-in,Y,N,LARGE,16,F4F4F4,#questiontable { font-size: 17px; }

@@ -1,0 +1,3 @@
+form_name,control_condition,apply_to_data_entry,apply_to_survey_autocontinue,apply_to_mycap_tasks
+demographics,[consent_given]='1',y,y,n
+mood,"[consent_given]='1' and [dem_age]<>""""",y,y,n

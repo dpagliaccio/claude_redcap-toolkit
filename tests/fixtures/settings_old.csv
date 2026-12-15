@@ -1,0 +1,2 @@
+form_name,title,survey_enabled,save_and_return,text_size,font_family,theme_bg_page,custom_css
+mood,Daily questions,Y,N,LARGE,16,FFFFFF,#questiontable { font-size: 16px; }
